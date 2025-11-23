@@ -1,0 +1,10 @@
+# Core dependencies
+requests>=2.28.0
+
+# Optional: Async scanning support
+aiohttp>=3.8.0
+
+# Optional: Development/Testing
+pytest>=7.0.0
+pytest-asyncio>=0.20.0
+responses>=0.22.0
